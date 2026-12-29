@@ -175,6 +175,7 @@ tbody th.grp{font-style:italic;font-weight:700;color:var(--ink2);padding-top:12p
 tbody tr.dash td{border-top:1px dashed #bdb9cc}
 tbody tr.ours td{background:var(--lav)}
 tbody tr.ours td:first-child{border-radius:6px 0 0 6px}tbody tr.ours td:last-child{border-radius:0 6px 6px 0}
+table{border-bottom:1.6px solid var(--ink)}tbody tr.ours:last-child td:first-child{border-bottom-left-radius:0}tbody tr.ours:last-child td:last-child{border-bottom-right-radius:0}
 table .m{color:#6f6f7b;font-size:14.5px}
 td.g,thead th.g{padding-left:20px}
 thead th[rowspan]{border-bottom:1px solid var(--ink)}thead th[colspan]{position:relative}
